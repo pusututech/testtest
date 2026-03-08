@@ -1,0 +1,28 @@
+# Available runners configured by board.cmake.
+runners:
+- pyocd
+- jlink
+
+# Default flash runner if --runner is not given.
+flash-runner: pyocd
+
+# Default debug runner if --runner is not given.
+debug-runner: pyocd
+
+# Common runner configuration values.
+config:
+  board_dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/boards/arm/ats3085s4_emmc
+  # Build outputs:
+  elf_file: zephyr.elf
+  hex_file: zephyr.hex
+  bin_file: zephyr.bin
+  # Host tools:
+  gdb: D:/Actions/ZEPHYR_SDK/1.05/gcc-arm-none-eabi-9-2020-q2-update-win32/bin/arm-none-eabi-gdb.exe
+
+# Runner specific arguments
+args:
+  pyocd:
+    - --target=leopard
+  jlink:
+    - --device=leopard
+    - --speed=10000

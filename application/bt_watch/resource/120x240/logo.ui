@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!--Actions IDE, Rapid Application Development-->
+<ui-rad>
+    <property name="prj_name" value="logo" />
+    <property name="prj_language" value="0x0" />
+    <property name="prj_screen_width" value="0x78" />
+    <property name="prj_screen_height" value="0xf0" />
+    <property name="prj_res_file" value="..\..\boards\ats3089c_dev_watch\sdfs_k\logo.res" />
+    <property name="prj_res_str_dir" value="..\..\boards\ats3089c_dev_watch\sdfs_k" />
+    <property name="prj_res_head_file" value="..\454x454\logo_pic.h" />
+    <property name="prj_res_str_head_file" value="..\454x454\logo_str.h" />
+    <property name="prj_sty_head_file" value=".\logo_sty.h" />
+    <property name="prj_sty_file" value="..\..\boards\ats3089c_dev_watch\sdfs_k\logo.sty" />
+    <property name="prj_build_res_type" value="0x1" />
+    <property name="prj_build_res_mode" value="0x0" />
+    <property name="prj_case_path" value="..\120x240" />
+    <property name="prj_sdk_path" value="..\120x240" />
+    <property name="desktop_file_create" value="0x0" />
+    <property name="desktop_file_path" value="" />
+    <property name="desktop_file_comment" value="" />
+    <property name="desktop_file_exec_dir" value="/mnt/diska/apps/" />
+    <property name="desktop_file_type" value="0x0" />
+    <property name="desktop_file_child" value="" />
+    <property name="desktop_file_exec" value="Application.app" />
+    <property name="desktop_file_icon_id" value="0x0" />
+    <property name="desktop_file_icon" value="0x0" />
+    <property name="desktop_file_name_id" value="0x0" />
+    <property name="desktop_file_name" value="Application" />
+    <property name="desktop_file_name_str_id" value="" />
+    <scene>
+        <property name="name" value="SCENE_LOGO" />
+        <property name="id" value="0" />
+        <property name="direction" value="0" />
+        <property name="key1" value="1" />
+        <property name="key2" value="2" />
+        <property name="key3" value="3" />
+        <property name="key4" value="4" />
+        <property name="key5" value="5" />
+        <property name="key6" value="6" />
+        <property name="key7" value="7" />
+        <property name="key8" value="8" />
+        <property name="key9" value="9" />
+        <property name="key10" value="10" />
+        <property name="key11" value="11" />
+        <property name="key12" value="12" />
+        <property name="key13" value="13" />
+        <property name="key14" value="14" />
+        <property name="key15" value="15" />
+        <property name="key16" value="16" />
+        <element class="resgroup_resource">
+            <property name="name" value="window" />
+            <property name="id" value="1" />
+            <property name="x" value="0x0000" />
+            <property name="y" value="0x0000" />
+            <property name="width" value="0x0078" />
+            <property name="height" value="0x00f0" />
+            <property name="background" value="0x00000000" />
+            <property name="opaque" value="0x0000" />
+            <property name="transparency" value="0x00ff" />
+            <property name="visible" value="0x0001" />
+            <property name="editable" value="1" />
+            <element class="picture_resource">
+                <property name="name" value="PIC_LOGO" />
+                <property name="id" value="2" />
+                <property name="x" value="0x0010" />
+                <property name="y" value="0x004e" />
+                <property name="width" value="0x0056" />
+                <property name="height" value="0x0056" />
+                <property name="visible" value="0x0010" />
+                <property name="compress" value="0x0000" />
+                <property name="PNG_A8" value="0x0000" />
+                <property name="ARGB" value="0x0000" />
+                <property name="resFormat" value="0x00ff" />
+                <property name="block" value="0x0000" />
+                <property name="blockSize" value="0x0000" />
+                <element class="layer">
+                    <property name="0" value=".\logo\logo.jpg" />
+                </element>
+            </element>
+            <element class="picture_resource">
+                <property name="name" value="PIC_OTA" />
+                <property name="id" value="3" />
+                <property name="x" value="0x0000" />
+                <property name="y" value="0x0001" />
+                <property name="width" value="0x0078" />
+                <property name="height" value="0x00f0" />
+                <property name="visible" value="0x0010" />
+                <property name="compress" value="0x0000" />
+                <property name="PNG_A8" value="0x0000" />
+                <property name="ARGB" value="0x0000" />
+                <property name="resFormat" value="0x00ff" />
+                <property name="block" value="0x0000" />
+                <property name="blockSize" value="0x0000" />
+                <element class="layer">
+                    <property name="0" value=".\logo\ota.jpg" />
+                </element>
+            </element>
+            <element class="picture_resource">
+                <property name="name" value="PIC_BYE" />
+                <property name="id" value="4" />
+                <property name="x" value="0x0000" />
+                <property name="y" value="0x0001" />
+                <property name="width" value="0x0078" />
+                <property name="height" value="0x00f0" />
+                <property name="visible" value="0x0010" />
+                <property name="compress" value="0x0000" />
+                <property name="PNG_A8" value="0x0000" />
+                <property name="ARGB" value="0x0000" />
+                <property name="resFormat" value="0x00ff" />
+                <property name="block" value="0x0000" />
+                <property name="blockSize" value="0x0000" />
+                <element class="layer">
+                    <property name="0" value=".\logo\goodby.jpg" />
+                </element>
+            </element>
+            <element class="picture_resource">
+                <property name="name" value="PIC_REC" />
+                <property name="id" value="5" />
+                <property name="x" value="0x001e" />
+                <property name="y" value="0x005b" />
+                <property name="width" value="0x0040" />
+                <property name="height" value="0x0040" />
+                <property name="visible" value="0x0010" />
+                <property name="resFormat" value="0x00ff" />
+                <property name="block" value="0x0000" />
+                <property name="blockSize" value="0x0000" />
+                <property name="compress" value="0x0000" />
+                <property name="PNG_A8" value="0x0000" />
+                <property name="ARGB" value="0x0000" />
+                <element class="layer">
+                    <property name="0" value=".\logo\rec.jpg" />
+                </element>
+            </element>
+            <element class="picture_resource">
+                <property name="name" value="PIC_CNCT" />
+                <property name="id" value="6" />
+                <property name="x" value="0x0000" />
+                <property name="y" value="0x0001" />
+                <property name="width" value="0x0078" />
+                <property name="height" value="0x00f0" />
+                <property name="visible" value="0x0010" />
+                <property name="resFormat" value="0x00ff" />
+                <property name="block" value="0x0000" />
+                <property name="blockSize" value="0x0000" />
+                <property name="compress" value="0x0000" />
+                <property name="PNG_A8" value="0x0000" />
+                <property name="ARGB" value="0x0000" />
+                <element class="layer">
+                    <property name="0" value=".\logo\已连接.jpg" />
+                </element>
+            </element>
+            <element class="picture_resource">
+                <property name="name" value="PIC_CNCTING" />
+                <property name="id" value="7" />
+                <property name="x" value="0x0000" />
+                <property name="y" value="0x0001" />
+                <property name="width" value="0x0078" />
+                <property name="height" value="0x00f0" />
+                <property name="visible" value="0x0010" />
+                <property name="resFormat" value="0x00ff" />
+                <property name="block" value="0x0000" />
+                <property name="blockSize" value="0x0000" />
+                <property name="compress" value="0x0000" />
+                <property name="PNG_A8" value="0x0000" />
+                <property name="ARGB" value="0x0000" />
+                <element class="layer">
+                    <property name="0" value=".\logo\连接中.jpg" />
+                </element>
+            </element>
+            <element class="picture_resource">
+                <property name="name" value="PIC_IDL" />
+                <property name="id" value="8" />
+                <property name="x" value="0x0000" />
+                <property name="y" value="0x0000" />
+                <property name="width" value="0x0078" />
+                <property name="height" value="0x00f0" />
+                <property name="visible" value="0x0010" />
+                <property name="resFormat" value="0x00ff" />
+                <property name="block" value="0x0000" />
+                <property name="blockSize" value="0x0000" />
+                <property name="compress" value="0x0000" />
+                <property name="PNG_A8" value="0x0000" />
+                <property name="ARGB" value="0x0000" />
+                <element class="layer">
+                    <property name="0" value=".\logo\idle.jpg" />
+                </element>
+            </element>
+            <element class="picture_resource">
+                <property name="name" value="PIC_CHARG" />
+                <property name="id" value="9" />
+                <property name="x" value="0x0000" />
+                <property name="y" value="0x0000" />
+                <property name="width" value="0x0078" />
+                <property name="height" value="0x00f0" />
+                <property name="visible" value="0x0010" />
+                <property name="resFormat" value="0x00ff" />
+                <property name="block" value="0x0000" />
+                <property name="blockSize" value="0x0000" />
+                <property name="compress" value="0x0000" />
+                <property name="PNG_A8" value="0x0000" />
+                <property name="ARGB" value="0x0000" />
+                <element class="layer">
+                    <property name="0" value=".\logo\充电中.jpg" />
+                </element>
+            </element>
+        </element>
+    </scene>
+    <resource>
+        <picture value=".\logo\logo.jpg" />
+        <picture value=".\logo\rec.jpg" />
+        <picture value=".\logo\ota.jpg" />
+        <picture value=".\logo\goodby.jpg" />
+        <picture value=".\logo\已连接.jpg" />
+        <picture value=".\logo\连接中.jpg" />
+        <picture value=".\logo\idle.jpg" />
+        <picture value=".\logo\充电中.jpg" />
+    </resource>
+    <config>
+        <property name="blockHeight" value="78" />
+        <property name="blockWidth" value="78" />
+        <property name="cacheID" value="EF455B95477D6FE1C76CD6AB3DEB597B" />
+        <property name="compressFormat" value="2" />
+        <property name="index_algo" value="0" />
+        <property name="index_frameDelay" value="-1" />
+        <property name="index_isDithering" value="0" />
+        <property name="is8BPNGIndex8Comp" value="1" />
+        <property name="is8BPNGToIndex8" value="1" />
+        <property name="isBlockCompress" value="0" />
+        <property name="isCompressRes" value="1" />
+        <property name="isDither" value="0" />
+        <property name="isPNGARGBToETC2" value="1" />
+        <property name="isRawJpeg" value="0" />
+        <property name="isRebuildETC2Res" value="0" />
+        <property name="isSplitRes" value="0" />
+        <property name="picResFormat" value="0" />
+        <property name="projectVersoion" value="0" />
+        <property name="rawJpeg_Quar" value="80" />
+        <property name="rawJpeg_blockHeight" value="466" />
+        <property name="rawJpeg_blockWidth" value="466" />
+        <property name="rawJpeg_minHeight" value="160" />
+        <property name="rawJpeg_minWidth" value="160" />
+        <property name="rawJpeg_perPixBytes" value="2" />
+        <property name="resMode" value="0" />
+        <property name="splitResSize" value="10" />
+    </config>
+</ui-rad>

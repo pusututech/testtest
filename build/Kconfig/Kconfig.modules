@@ -1,0 +1,78 @@
+menu "fatfs (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\thirdparty\fs\fatfs)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/thirdparty/fs/fatfs/Kconfig"
+config ZEPHYR_FATFS_MODULE
+	bool
+	default y
+endmenu
+menu "lvgl (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\thirdparty\lib\gui\lvgl)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/thirdparty/lib/gui/lvgl/porting/Kconfig"
+config ZEPHYR_LVGL_MODULE
+	bool
+	default y
+endmenu
+menu "aicxtek (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\thirdparty\lib\aicxtek)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/thirdparty/lib/aicxtek/Kconfig"
+config ZEPHYR_AICXTEK_MODULE
+	bool
+	default y
+endmenu
+menu "mbedtls (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\thirdparty\crypto\mbedtls)"
+osource "$(ZEPHYR_MBEDTLS_KCONFIG)"
+config ZEPHYR_MBEDTLS_MODULE
+	bool
+	default y
+endmenu
+menu "base (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\base)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/base/Kconfig"
+config ZEPHYR_BASE_MODULE
+	bool
+	default y
+endmenu
+menu "system (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\system)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/system/Kconfig"
+config ZEPHYR_SYSTEM_MODULE
+	bool
+	default y
+endmenu
+menu "audio (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\audio)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/audio/Kconfig"
+config ZEPHYR_AUDIO_MODULE
+	bool
+	default y
+endmenu
+menu "media (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\media)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/media/Kconfig"
+config ZEPHYR_MEDIA_MODULE
+	bool
+	default y
+endmenu
+menu "ota (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\ota)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/ota/Kconfig"
+config ZEPHYR_OTA_MODULE
+	bool
+	default y
+endmenu
+menu "bluetooth (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\bluetooth)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/bluetooth/Kconfig"
+config ZEPHYR_BLUETOOTH_MODULE
+	bool
+	default y
+endmenu
+menu "display (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\display)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/display/Kconfig"
+config ZEPHYR_DISPLAY_MODULE
+	bool
+	default y
+endmenu
+menu "usb (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\usb)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/usb/Kconfig"
+config ZEPHYR_USB_MODULE
+	bool
+	default y
+endmenu
+menu "sensor (D:\wintools\GITCODE\ast3089_recording_card_for_yandex\local\framework\sensor)"
+osource "D:/wintools/GITCODE/ast3089_recording_card_for_yandex/local/framework/sensor/Kconfig"
+config ZEPHYR_SENSOR_MODULE
+	bool
+	default y
+endmenu

@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "Zephyr SDK",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Actions/ZEPHYR_SDK/1.02/gcc-arm-none-eabi-9-2020-q2-update-win32/lib/gcc/arm-none-eabi/9.3.1/include",
+                "${workspaceFolder}/application/bt_watch/outdir/*/zephyr/include/generated/",
+                "${workspaceFolder}/application/bt_watch/outdir/ats3089c_dev_watch/zephyr/include/generated/"
+
+            ],
+            "defines": [
+                "__ZEPHYR__",
+                "__EMBEDDED__",
+                "__arm__",
+                "__arm",
+                "F_CPU=1000000UL",
+                "CONFIG_DJ_CUSTOMER=1"
+                
+            ],
+            "forcedInclude": [
+                "${workspaceFolder}/application/bt_watch/outdir/ats3089c_dev_watch/zephyr/include/generated/autoconf.h"
+            ]
+        }
+    ],
+    "version": 4
+}

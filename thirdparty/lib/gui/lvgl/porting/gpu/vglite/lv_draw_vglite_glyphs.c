@@ -1,0 +1,114 @@
+/**
+ * @file lv_draw_vglite_glyphs.c
+ *
+ */
+
+/*
+ * Copyright (c) 2020 Actions Technology Co., Ltd
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/*********************
+ *      INCLUDES
+ *********************/
+
+#include "lv_draw_vglite_glyphs.h"
+
+#if LV_USE_GPU_ACTS_VG_LITE
+#include "lv_vglite_buf.h"
+#include <math.h>
+
+/*********************
+ *      DEFINES
+ *********************/
+
+/**********************
+ *      TYPEDEFS
+ **********************/
+
+/**********************
+ *  STATIC PROTOTYPES
+ **********************/
+
+/**********************
+ *  STATIC VARIABLES
+ **********************/
+
+/**********************
+ *      MACROS
+ **********************/
+
+/**********************
+ *   GLOBAL FUNCTIONS
+ **********************/
+
+lv_res_t lv_gpu_vglite_draw_glyphs(const lv_area_t * dest_area, const lv_font_glyph_dsc_t * g,
+                                   const lv_area_t * gbox, const lv_svgfont_bitmap_dsc_t * path_dsc,
+                                   const lv_draw_label_dsc_t * dsc)
+{
+    vg_lite_error_t err = VG_LITE_SUCCESS;
+    vg_lite_path_t path;
+    vg_lite_color_t vgcol; /* vglite takes ABGR */
+    vg_lite_buffer_t * vgbuf = lv_vglite_get_dest_buf();
+
+    /* Choose vglite blend mode based on given lvgl blend mode */
+    vg_lite_blend_t vglite_blend_mode = VG_LITE_BLEND_NONE;
+    if(dsc->opa < (lv_opa_t)LV_OPA_MAX || dsc->blend_mode != LV_BLEND_MODE_NORMAL)
+        vglite_blend_mode = lv_vglite_get_blend_mode(dsc->blend_mode);
+
+    vg_lite_float_t box_x1 = g->ofs_x / path_dsc->scale;
+    vg_lite_float_t box_x2 = (float)(g->ofs_x + (int16_t)g->box_w) / path_dsc->scale;
+    vg_lite_float_t box_y1 = (float)(-g->ofs_y - (int16_t)g->box_h) / path_dsc->scale;
+    vg_lite_float_t box_y2 = (float)(-g->ofs_y) / path_dsc->scale;
+
+    /*** Init path ***/
+    err = vg_lite_init_path(&path, (sizeof(lv_svgfont_coord_t) == 2) ? VG_LITE_S16 : VG_LITE_S32,
+                            VG_LITE_HIGH, path_dsc->path_len, path_dsc->path_data,
+                            box_x1, box_y1, box_x2, box_y2);
+    VG_LITE_ERR_RETURN_INV(err, "Init path failed.");
+
+    vg_lite_matrix_t matrix;
+    vg_lite_identity(&matrix);
+    vg_lite_translate(gbox->x1 - g->ofs_x, gbox->y2 + 1 + g->ofs_y, &matrix);
+    vg_lite_scale(path_dsc->scale, path_dsc->scale, &matrix);
+
+    lv_color32_t col32 = { .full = lv_color_to32(dsc->color) }; /*Convert color to RGBA8888*/
+    vg_lite_buffer_format_t color_format = VG_LITE_RGBA8888;
+    if(lv_vglite_premult_and_swizzle(&vgcol, col32, dsc->opa, color_format) != LV_RES_OK)
+        VG_LITE_RETURN_INV("Premultiplication and swizzle failed.");
+
+    lv_area_t path_area_clip;
+    path_area_clip.x1 = LV_MAX(gbox->x1, 0);
+    path_area_clip.y1 = LV_MAX(gbox->y1, 0);
+    path_area_clip.x2 = LV_MIN(gbox->x2, vgbuf->width - 1);
+    path_area_clip.y2 = LV_MIN(gbox->y2, vgbuf->height - 1);
+
+    bool need_scissor = !_lv_area_is_in(&path_area_clip, dest_area, 0);
+    if(need_scissor) {
+        lv_vglite_set_scissor(dest_area);
+    }
+
+    /*** Draw glyphs ***/
+    err = vg_lite_draw(vgbuf, &path, VG_LITE_FILL_NON_ZERO, &matrix, vglite_blend_mode, vgcol);
+    if(err != VG_LITE_SUCCESS)
+        VG_LITE_ERR_RETURN_INV(err, "Draw glyph failed.");
+
+    if(need_scissor) {
+        lv_vglite_disable_scissor();
+    }
+
+    if(lv_vglite_run(dest_area) != LV_RES_OK)
+        VG_LITE_RETURN_INV("Run failed.");
+
+    err = vg_lite_clear_path(&path);
+    VG_LITE_ERR_RETURN_INV(err, "Clear path failed.");
+
+    return LV_RES_OK;
+}
+
+/**********************
+ *   STATIC FUNCTIONS
+ **********************/
+
+#endif /*LV_USE_GPU_ACTS_VG_LITE*/

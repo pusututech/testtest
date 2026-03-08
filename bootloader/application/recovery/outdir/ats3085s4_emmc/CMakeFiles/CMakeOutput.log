@@ -1,0 +1,395 @@
+The target system is: Generic - 2.7.0 - arm
+The host system is: Windows - 10.0.26200 - AMD64
+Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+Compiler: D:/Actions/ZEPHYR_SDK/1.05/gcc-arm-none-eabi-9-2020-q2-update-win32/bin/arm-none-eabi-gcc.exe 
+Build flags: 
+Id flags: -c 
+
+The output was:
+0
+
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+
+The C compiler identification is GNU, found in "D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/3.21.3/CompilerIdC/CMakeCCompilerId.o"
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler: D:/Actions/ZEPHYR_SDK/1.05/gcc-arm-none-eabi-9-2020-q2-update-win32/bin/arm-none-eabi-gcc.exe 
+Build flags: 
+Id flags: -c 
+
+The output was:
+0
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+
+The CXX compiler identification is GNU, found in "D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/3.21.3/CompilerIdCXX/CMakeCXXCompilerId.o"
+
+Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+arm-none-eabi-gcc.exe (GNU Arm Embedded Toolchain 9-2020-q2-update) 9.3.1 20200408 (release)
+Copyright (C) 2019 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0_ succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_87246 && [1/2] Building C object CMakeFiles/cmTC_87246.dir/src.c.obj
+[2/2] Linking C executable cmTC_87246
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Wpointer_sign_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_18e2c && [1/2] Building C object CMakeFiles/cmTC_18e2c.dir/src.c.obj
+[2/2] Linking C executable cmTC_18e2c
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Wpointer_arith_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_fa463 && [1/2] Building C object CMakeFiles/cmTC_fa463.dir/src.c.obj
+[2/2] Linking C executable cmTC_fa463
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Wexpansion_to_defined_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_89238 && [1/2] Building C object CMakeFiles/cmTC_89238.dir/src.c.obj
+[2/2] Linking C executable cmTC_89238
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Wlogical_op_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_21554 && [1/2] Building C object CMakeFiles/cmTC_21554.dir/src.c.obj
+[2/2] Linking C executable cmTC_21554
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Wmissing_field_initializers_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_ae878 && [1/2] Building C object CMakeFiles/cmTC_ae878.dir/src.c.obj
+[2/2] Linking C executable cmTC_ae878
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Wpacked_bitfield_compat_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_1a790 && [1/2] Building C object CMakeFiles/cmTC_1a790.dir/src.c.obj
+[2/2] Linking C executable cmTC_1a790
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Wvla_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_4fc75 && [1/2] Building C object CMakeFiles/cmTC_4fc75.dir/src.c.obj
+[2/2] Linking C executable cmTC_4fc75
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Wunused_but_set_variable_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_af0aa && [1/2] Building C object CMakeFiles/cmTC_af0aa.dir/src.c.obj
+[2/2] Linking C executable cmTC_af0aa
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_Werror_implicit_int_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_e7f85 && [1/2] Building C object CMakeFiles/cmTC_e7f85.dir/src.c.obj
+[2/2] Linking C executable cmTC_e7f85
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fno_freestanding_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_0010b && [1/2] Building C object CMakeFiles/cmTC_0010b.dir/src.c.obj
+[2/2] Linking C executable cmTC_0010b
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_gdwarf_4_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_8e69b && [1/2] Building C object CMakeFiles/cmTC_8e69b.dir/src.c.obj
+[2/2] Linking C executable cmTC_8e69b
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___print_memory_usage succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_4a513 && [1/2] Building C object CMakeFiles/cmTC_4a513.dir/src.c.obj
+[2/2] Linking C executable cmTC_4a513
+Memory region         Used Size  Region Size  %age Used
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fsanitize_address succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_30f1a && [1/2] Building C object CMakeFiles/cmTC_30f1a.dir/src.c.obj
+[2/2] Linking C executable cmTC_30f1a
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__fsanitize_undefined succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_c5cf0 && [1/2] Building C object CMakeFiles/cmTC_c5cf0.dir/src.c.obj
+[2/2] Linking C executable cmTC_c5cf0
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_338f5 && [1/2] Building C object CMakeFiles/cmTC_338f5.dir/src.c.obj
+[2/2] Linking C executable cmTC_338f5
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__mcpu_cortex_m33_nodsp succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_08002 && [1/2] Building C object CMakeFiles/cmTC_08002.dir/src.c.obj
+[2/2] Linking C executable cmTC_08002
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__mthumb succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_5a0a5 && [1/2] Building C object CMakeFiles/cmTC_5a0a5.dir/src.c.obj
+[2/2] Linking C executable cmTC_5a0a5
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__mabi_aapcs succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_0d5e8 && [1/2] Building C object CMakeFiles/cmTC_0d5e8.dir/src.c.obj
+[2/2] Linking C executable cmTC_0d5e8
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___gc_sections succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_c00ec && [1/2] Building C object CMakeFiles/cmTC_c00ec.dir/src.c.obj
+[2/2] Linking C executable cmTC_c00ec
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___build_id_none succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_f4cf9 && [1/2] Building C object CMakeFiles/cmTC_f4cf9.dir/src.c.obj
+[2/2] Linking C executable cmTC_f4cf9
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___sort_common_descending succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_6a4c5 && [1/2] Building C object CMakeFiles/cmTC_6a4c5.dir/src.c.obj
+[2/2] Linking C executable cmTC_6a4c5
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___sort_section_alignment succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_a6a66 && [1/2] Building C object CMakeFiles/cmTC_a6a66.dir/src.c.obj
+[2/2] Linking C executable cmTC_a6a66
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__nostdlib succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_6542a && [1/2] Building C object CMakeFiles/cmTC_6542a.dir/src.c.obj
+[2/2] Linking C executable cmTC_6542a
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__static succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_76e70 && [1/2] Building C object CMakeFiles/cmTC_76e70.dir/src.c.obj
+[2/2] Linking C executable cmTC_76e70
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__no_pie succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_05f8c && [1/2] Building C object CMakeFiles/cmTC_05f8c.dir/src.c.obj
+[2/2] Linking C executable cmTC_05f8c
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl__X succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_663bb && [1/2] Building C object CMakeFiles/cmTC_663bb.dir/src.c.obj
+[2/2] Linking C executable cmTC_663bb
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl__N succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_2b858 && [1/2] Building C object CMakeFiles/cmTC_2b858.dir/src.c.obj
+[2/2] Linking C executable cmTC_2b858
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0__Wl___orphan_handling_warn succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_6c711 && [1/2] Building C object CMakeFiles/cmTC_6c711.dir/src.c.obj
+[2/2] Linking C executable cmTC_6c711
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fno_asynchronous_unwind_tables_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_40e89 && [1/2] Building C object CMakeFiles/cmTC_40e89.dir/src.c.obj
+[2/2] Linking C executable cmTC_40e89
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fno_pie_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_54310 && [1/2] Building C object CMakeFiles/cmTC_54310.dir/src.c.obj
+[2/2] Linking C executable cmTC_54310
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fno_pic_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_136fb && [1/2] Building C object CMakeFiles/cmTC_136fb.dir/src.c.obj
+[2/2] Linking C executable cmTC_136fb
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fno_strict_overflow_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_2dc36 && [1/2] Building C object CMakeFiles/cmTC_2dc36.dir/src.c.obj
+[2/2] Linking C executable cmTC_2dc36
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fno_reorder_functions_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_73131 && [1/2] Building C object CMakeFiles/cmTC_73131.dir/src.c.obj
+[2/2] Linking C executable cmTC_73131
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fno_defer_pop_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_39a74 && [1/2] Building C object CMakeFiles/cmTC_39a74.dir/src.c.obj
+[2/2] Linking C executable cmTC_39a74
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fmacro_prefix_map_D__works_SDK_3085s_GJ_NEW_SDK_bootloader_application_recovery_CMAKE_SOURCE_DIR_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_f3932 && [1/2] Building C object CMakeFiles/cmTC_f3932.dir/src.c.obj
+[2/2] Linking C executable cmTC_f3932
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fmacro_prefix_map_D__works_SDK_3085s_GJ_NEW_SDK_bootloader_ZEPHYR_BASE_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_c7f3a && [1/2] Building C object CMakeFiles/cmTC_c7f3a.dir/src.c.obj
+[2/2] Linking C executable cmTC_c7f3a
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fmacro_prefix_map_D__works_SDK_3085s_GJ_NEW_SDK_WEST_TOPDIR_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_94583 && [1/2] Building C object CMakeFiles/cmTC_94583.dir/src.c.obj
+[2/2] Linking C executable cmTC_94583
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_ffunction_sections_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_7e8d1 && [1/2] Building C object CMakeFiles/cmTC_7e8d1.dir/src.c.obj
+[2/2] Linking C executable cmTC_7e8d1
+
+
+Source file was:
+int main(void) { return 0; }
+Performing C SOURCE FILE Test check_fdata_sections_C__nostartfiles__nostdlib__isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include___isystem__d__actions_zephyr_sdk_1_05_gcc_arm_none_eabi_9_2020_q2_update_win32_bin____lib_gcc_arm_none_eabi_9_3_1_include_fixed___Wl___unresolved_symbols_ignore_in_object_files__Wl___entry_0 succeeded with the following output:
+Change Dir: D:/works/SDK/3085s/GJ_NEW_SDK/bootloader/application/recovery/outdir/ats3085s4_emmc/CMakeFiles/CMakeTmp
+
+Run Build Command(s):D:/Actions/ZEPHYR_SDK/1.05/bin/ninja.exe cmTC_8dcb9 && [1/2] Building C object CMakeFiles/cmTC_8dcb9.dir/src.c.obj
+[2/2] Linking C executable cmTC_8dcb9
+
+
+Source file was:
+int main(void) { return 0; }

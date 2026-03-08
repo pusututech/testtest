@@ -1,0 +1,410 @@
+/*
+ * Copyright (c) 2022 Syntiant Corp.  All rights reserved.
+ * Contact at http://www.syntiant.com
+ *
+ * This software is available to you under a choice of one of two licenses.
+ * You may choose to be licensed under the terms of the GNU General Public
+ * License (GPL) Version 2, available from the file LICENSE in the main
+ * directory of this source tree, or the OpenIB.org BSD license below.  Any
+ * code involving Linux software will require selection of the GNU General
+ * Public License (GPL) Version 2.
+ *
+ * OPENIB.ORG BSD LICENSE
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions are met:
+ *
+ * 1. Redistributions of source code must retain the above copyright notice,
+ * this list of conditions and the following disclaimer.
+ *
+ * 2. Redistributions in binary form must reproduce the above copyright
+ * notice, this list of conditions and the following disclaimer in the
+ * documentation and/or other materials provided with the distribution.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ * FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ * DEALINGS IN THE SOFTWARE.
+ 	** SDK: v129 **
+*/
+
+#ifndef NDP120_DSP_MAILBOX_H_
+#define NDP120_DSP_MAILBOX_H_
+
+#ifdef NDP250
+#include <syntiant-dsp-firmware/ndp250_dsp_dnn.h>
+#else
+#include <syntiant-dsp-firmware/ndp120_dsp_dnn.h>
+#endif
+
+typedef uint32_t ndp120_dsp_mailbox_msg_t;
+
+#define NDP120_DSP_MB_PAYLOAD_SHIFT 0
+#define NDP120_DSP_MB_PAYLOAD_MASK  0xFFFF
+#define NDP120_DSP_MB_MESSAGE_SHIFT 0x10
+#define NDP120_DSP_MB_MESSAGE_MASK  0xFF
+#define NDP120_DSP_MB_SEQ_SHIFT     0x18
+#define NDP120_DSP_MB_SEQ_MASK      0x3F
+#define NDP120_DSP_MB_TYPE_SHIFT    0x1E
+#define NDP120_DSP_MB_TYPE_MASK     0x1
+#define NDP120_DSP_MB_TOGGLE_SHIFT  0x1F
+#define NDP120_DSP_MB_TOGGLE_MASK   0x1
+#define NDP120_H2D_MB_PAYLOAD_SHIFT 0x10
+#define NDP120_H2D_MB_PAYLOAD_MASK  0xFFFF
+
+#define NDP120_M2D_MB_EXT_PARAMS_SHIFT  (16)
+#define NDP120_M2D_MB_EXT_PARAMS_MASK   (0xFFFF)
+#define NDP120_M2D_MB_SET_EXT_PARAMS(x1, x2) \
+    ((x1) | \
+    (((x2) & NDP120_M2D_MB_EXT_PARAMS_MASK) << NDP120_M2D_MB_EXT_PARAMS_SHIFT))
+
+#define NDP120_M2D_MB_EXT_GET_PAYLOAD(x) \
+    (((x) >> NDP120_M2D_MB_EXT_PARAMS_SHIFT) & NDP120_M2D_MB_EXT_PARAMS_MASK)
+#define NDP120_M2D_MB_EXT_GET_PARAMS(x)   (x & NDP120_M2D_MB_EXT_PARAMS_MASK)
+
+#define NDP120_DSP_MB_GET_PAYLOAD(x) \
+    (((x) >> NDP120_DSP_MB_PAYLOAD_SHIFT) & NDP120_DSP_MB_PAYLOAD_MASK)
+#define NDP120_DSP_MB_SET_PAYLOAD(x, y) \
+    (((x) & ~(NDP120_DSP_MB_PAYLOAD_MASK << NDP120_DSP_MB_PAYLOAD_SHIFT)) | \
+    (((y) & NDP120_DSP_MB_PAYLOAD_MASK) << NDP120_DSP_MB_PAYLOAD_SHIFT))
+
+#define NDP120_DSP_MB_GET_MESSAGE(x) \
+    (((x) >> NDP120_DSP_MB_MESSAGE_SHIFT) & NDP120_DSP_MB_MESSAGE_MASK)
+#define NDP120_DSP_MB_SET_MESSAGE(x, y) \
+    (((x) & ~(NDP120_DSP_MB_MESSAGE_MASK << NDP120_DSP_MB_MESSAGE_SHIFT)) | \
+    (((y) & NDP120_DSP_MB_MESSAGE_MASK) << NDP120_DSP_MB_MESSAGE_SHIFT))
+
+#define NDP120_DSP_MB_GET_SEQ(x) \
+    (((x) >> NDP120_DSP_MB_SEQ_SHIFT) & NDP120_DSP_MB_SEQ_MASK)
+#define NDP120_DSP_MB_SET_SEQ(x, y) \
+    (((x) & ~(NDP120_DSP_MB_SEQ_MASK << NDP120_DSP_MB_SEQ_SHIFT)) | \
+    (((y) & NDP120_DSP_MB_SEQ_MASK) << NDP120_DSP_MB_SEQ_SHIFT))
+
+#define NDP120_DSP_MB_GET_TYPE(x) \
+    (((x) >> NDP120_DSP_MB_TYPE_SHIFT) & NDP120_DSP_MB_TYPE_MASK)
+#define NDP120_DSP_MB_SET_TYPE(x, y) \
+    (((x) & ~(NDP120_DSP_MB_TYPE_MASK << NDP120_DSP_MB_TYPE_SHIFT)) | \
+    (((y) & NDP120_DSP_MB_TYPE_MASK) << NDP120_DSP_MB_TYPE_SHIFT))
+
+#define NDP120_DSP_MB_GET_TOGGLE(x) \
+    (((x) >> NDP120_DSP_MB_TOGGLE_SHIFT) & NDP120_DSP_MB_TOGGLE_MASK)
+#define NDP120_DSP_MB_SET_TOGGLE(x, y) \
+    (((x) & ~(NDP120_DSP_MB_TOGGLE_MASK << NDP120_DSP_MB_TOGGLE_SHIFT)) | \
+    (((y) & NDP120_DSP_MB_TOGGLE_MASK) << NDP120_DSP_MB_TOGGLE_SHIFT))
+
+#define NDP120_H2D_MB_GET_PAYLOAD(x) \
+    (((x) >> NDP120_H2D_MB_PAYLOAD_SHIFT) & NDP120_H2D_MB_PAYLOAD_MASK)
+#define NDP120_H2D_MB_SET_PAYLOAD(x, y) \
+    (((x) & ~(NDP120_H2D_MB_PAYLOAD_MASK << NDP120_H2D_MB_PAYLOAD_SHIFT)) | \
+    (((y) & NDP120_H2D_MB_PAYLOAD_MASK) << NDP120_H2D_MB_PAYLOAD_SHIFT))
+
+#define NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GPIO_SHIFT 0
+#define NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GPIO_MASK 0x1F
+#define NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_STATE_SHIFT 0x5
+#define NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_STATE_MASK 0x1
+
+#define NDP_DSP_SOFTMAX_STATE_UPDATE_ALL_NN     0xFF
+
+#define NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GET_GPIO(x) \
+    (((x) >> NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GPIO_SHIFT) & \
+        NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GPIO_MASK)
+
+#define NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_SET_GPIO(x,y) \
+    (((x) & ~(NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GPIO_MASK << \
+        NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GPIO_SHIFT)) | \
+    (((y) & NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GPIO_MASK) << \
+        NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GPIO_SHIFT))
+
+#define NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_GET_STATE(x) \
+    (((x) >> NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_STATE_SHIFT) & \
+        NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_STATE_MASK)
+
+#define NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_SET_STATE(x,y) \
+    (((x) & ~(NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_STATE_MASK << \
+        NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_STATE_SHIFT)) | \
+    (((y) & NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_STATE_MASK) << \
+        NDP120_DSP_MB_NOTIFY_PAYLOAD_GPIO_CHANGE_STATE_SHIFT))
+
+#ifdef NDP250
+#define NDP120_MCU_OPEN_RAM_START   (0x20015800U)
+#define NDP120_MCU_OPEN_RAM_RESULTS (0x20015900U)
+#else
+#define NDP120_MCU_OPEN_RAM_START   (0x20007400U)
+#define NDP120_MCU_OPEN_RAM_RESULTS (0x20007500U)
+#endif
+
+/*Results returned from MCU & DSP are of same length*/
+#define NDP120_OPEN_RAM_RESULTS_LEN (256)
+
+#define NDP120_DSP_OPEN_RAM_START \
+    (NDP120_MCU_OPEN_RAM_RESULTS + NDP120_OPEN_RAM_RESULTS_LEN)
+#define NDP120_DSP_OPEN_RAM_RESULTS \
+    (NDP120_DSP_OPEN_RAM_START + NDP120_OPEN_RAM_RESULTS_LEN)
+
+#define NDP120_DSP_MB_H2D_ADDR     (NDP120_MCU_OPEN_RAM_START)
+#define NDP120_DSP_MB_H2D_SIZE     (8)
+#define NDP120_DSP_MB_H2D_WORDS    (2)
+
+#define NDP120_DSP_MB_D2H_SIZE     (4)
+#define NDP120_DSP_MB_D2H_ADDR     \
+    (NDP120_DSP_MB_H2D_ADDR + NDP120_DSP_MB_H2D_SIZE)
+
+enum {
+    NDP_MCU_MEMORY,
+    NDP_DSP_MEMORY
+};
+
+#define NDP_OPEN_RAM_RESULTS(x) \
+    ((x) == NDP_DSP_MEMORY ? \
+        NDP120_DSP_OPEN_RAM_RESULTS : \
+        NDP120_MCU_OPEN_RAM_RESULTS)
+
+/**
+ * @brief MCU to DSP request
+ */
+enum {
+    /* req */
+    NDP120_DSP_MB_M2D_PING                  = 0x00,
+    /* 0x01 and 0x03 are used only in SC3 device to disable and
+       enable interrupts in HIFI3 while sending dev into retention */
+    NDP120_DSP_MB_M2D_DISABLE_DSP_INT       = 0x01,
+    NDP120_DSP_MB_M2D_WAKEUP                = 0x03,
+    NDP120_DSP_MB_M2D_ADX_UPPER             = 0x04,
+    NDP120_DSP_MB_M2D_ADX_LOWER             = 0x05,
+    NDP120_DSP_MB_M2D_INIT_FLOW_AUDIO       = 0x06,
+    NDP120_DSP_MB_M2D_INIT_FLOW_FEATURE     = 0x07,
+    NDP120_DSP_MB_M2D_DSP_START             = 0x08,
+    NDP120_DSP_MB_M2D_EXTENDED_MB           = 0x09,
+    /* Extended MB messages */
+    NDP120_DSP_MB_M2D_EXTENDED_MB_START     = 0x90,
+    NDP120_DSP_MB_M2D_DSP_MODE_CHANGE       = NDP120_DSP_MB_M2D_EXTENDED_MB_START,
+    NDP120_DSP_MB_M2D_DNN_DATA_CLEANUP      = 0x91,
+    NDP120_DSP_MB_M2D_SENSOR_SET            = 0x92,
+    NDP120_DSP_MB_M2D_WFI_DISABLE           = 0x93,
+    NDP120_DSP_MB_M2D_ALGO_CONFIG_ALLOC     = 0x94,
+    NDP120_DSP_MB_M2D_DNN_METADATA          = 0x95,
+    NDP120_DSP_MB_M2D_ENABLE_SOFTMAX        = 0x96,
+    NDP120_DSP_MB_M2D_SET_DNN_RUN_DELAY     = 0x97,
+    NDP120_DSP_MB_M2D_SET_MISC_INPUT_SIZE   = 0x98,
+    NDP120_DSP_MB_M2D_SET_PWM_PARAMS        = 0x99,
+    NDP120_DSP_MB_M2D_EXTENDED_MB_END,
+
+    /* resp */
+    NDP120_DSP_MB_D2M_PONG                  = NDP120_DSP_MB_M2D_PING,
+    NDP120_DSP_MB_D2M_ADX_UPPER             = NDP120_DSP_MB_M2D_ADX_UPPER,
+    NDP120_DSP_MB_D2M_ADX_LOWER             = NDP120_DSP_MB_M2D_ADX_LOWER,
+    NDP120_DSP_MB_D2M_INIT_FLOW_AUDIO       = NDP120_DSP_MB_M2D_INIT_FLOW_AUDIO,
+    NDP120_DSP_MB_D2M_INIT_FLOW_FEATURE     = NDP120_DSP_MB_M2D_INIT_FLOW_FEATURE,
+    NDP120_DSP_MB_D2M_DSP_START             = NDP120_DSP_MB_M2D_DSP_START,
+    NDP120_DSP_MB_D2M_DSP_MODE_CHANGE       = NDP120_DSP_MB_M2D_DSP_MODE_CHANGE,
+    NDP120_DSP_MB_D2M_SENSOR_SET            = NDP120_DSP_MB_M2D_SENSOR_SET,
+    NDP120_DSP_MB_D2M_WFI_DISABLE           = NDP120_DSP_MB_M2D_WFI_DISABLE,
+    NDP120_DSP_MB_D2M_DISABLE_DSP_INT       = NDP120_DSP_MB_M2D_DISABLE_DSP_INT,
+    NDP120_DSP_MB_D2M_WAKEUP                = NDP120_DSP_MB_M2D_WAKEUP
+};
+
+/**
+ * @brief MCU to DSP payload
+ */
+enum {
+    NDP120_DSP_MB_M2D_PAYLOAD_NONE          = 0,
+    NDP120_DSP_MB_M2D_PAYLOAD_PLAY_BUZZER   = 1
+};
+
+/**
+ * @brief DSP to MCU request
+ */
+enum {
+    /* req */
+    NDP120_DSP_MB_D2M_PING                  = 0x00,
+    NDP120_DSP_MB_D2M_NN_DONE               = 0x01,
+    NDP120_DSP_MB_D2M_GPIO_CHANGE_LOW       = 0x02,
+    NDP120_DSP_MB_D2M_GPIO_CHANGE_HIGH      = 0x03,
+    NDP120_DSP_MB_D2M_HEARTBEAT             = 0x04,
+    NDP120_DSP_MB_D2M_RESET_POSTERIOR       = 0x05,
+    NDP120_DSP_MB_D2M_FETCH_STRENGTH_ADDR   = 0x06,
+    NDP120_DSP_MB_D2M_ALGO_REPORT_MATCH     = 0x07,
+#ifdef NDP250
+    NDP250_DSP_MB_D2M_CV_POSTERIOR_COMPLETE = 0x08,
+#endif
+    /* resp */
+    NDP120_DSP_MB_M2D_PONG                  = 0x00,
+    NDP120_DSP_MB_M2D_NN_DONE               = NDP120_DSP_MB_D2M_NN_DONE,
+    NDP120_DSP_MB_M2D_GPIO_CHANGE_LOW       = NDP120_DSP_MB_D2M_GPIO_CHANGE_LOW,
+    NDP120_DSP_MB_M2D_GPIO_CHANGE_HIGH      = NDP120_DSP_MB_D2M_GPIO_CHANGE_HIGH,
+    NDP120_DSP_MB_M2D_HEARTBEAT             = NDP120_DSP_MB_D2M_HEARTBEAT,
+    NDP120_DSP_MB_M2D_FETCH_STRENGTH_ADDR   = NDP120_DSP_MB_D2M_FETCH_STRENGTH_ADDR,
+    NDP120_DSP_MB_M2D_NN_NOT_LOADED         = 0xAE
+};
+
+/**
+ * @brief HOST to DSP request
+ */
+
+enum {
+    /* if you change the below, updated the code in
+     syntiant_ndp120_do_mailbox_req_no_sync() in ILIB */
+
+    /* req */
+    /* NO values lower than 0x0A.  0x00 --> 0x09 are
+       reserved my the MCU */
+    NDP120_DSP_MB_H2D_RESTART               = 0x0A,
+    NDP120_DSP_MB_H2D_ADX_UPPER             = 0x0B,
+    NDP120_DSP_MB_H2D_ADX_LOWER             = 0x0C,
+    NDP120_DSP_MB_H2D_MODE_CHANGE           = 0x0D,
+
+    /* Value below is for an "extended" message, which
+     will be placed in "NDP120_DSP_MAILBOX_ADDR" those enums are
+     NDP120_DSP_MB_H2D_EXT_* */
+    NDP120_DSP_MB_H2D_EXT                   = 0x0E,
+    NDP120_DSP_MB_D2H_EXT                   = NDP120_DSP_MB_H2D_EXT,
+
+    /* First extended message */
+    NDP120_DSP_MB_H2D_EXT_NN_LOAD_COMPLETE  = 0x0F,
+    NDP120_DSP_MB_H2D_EXT__START__          = NDP120_DSP_MB_H2D_EXT_NN_LOAD_COMPLETE,
+    NDP120_DSP_MB_H2D_EXT_SET_TANK_SIZE     = 0x10,
+    NDP120_DSP_MB_H2D_REQUEST_NOP           = 0x11,
+    NDP120_DSP_MB_H2D_EXT_SENSOR_SET        = 0x12,
+    NDP120_DSP_MB_H2D_EXT_VAD_CONTROL       = 0x13,
+    NDP120_DSP_MB_H2D_EXT_WFI_CONTROL       = 0x14,
+    NDP120_DSP_MB_H2D_EXT_ALGO_CONFIG_ALLOC = 0x15,
+    NDP120_DSP_MB_H2D_EXT_RESET_ALGO_CONFIG = 0x16,
+    NDP120_DSP_MB_H2D_EXT_MCU_CLK_DIV       = 0x17,
+    NDP120_DSP_MB_H2D_EXT_SET_DSP_DEBUG     = 0x18,
+    NDP120_DSP_MB_H2D_EXT_SENSOR_CONTROL    = 0x19,
+    NDP120_DSP_MB_H2D_EXT_AUTO_CLK_SCALING  = 0x1A,
+    NDP120_DSP_MB_H2D_EXT_GET_NN_INPUT_TYPE = 0x1B,
+    NDP120_DSP_MB_H2D_EXT_RW_POWER_PROFILE  = 0x1C,
+    NDP120_DSP_MB_H2D_EXT_INIT_RING_BUF_PTR = 0X1D,
+    NDP120_DSP_MB_H2D_EXT_READ_DNN_STATE    = 0x1E,
+    NDP120_DSP_MB_H2D_EXT_SET_DNN_RUN_DELAY = 0x1F,
+    /* reserve 0x20 for boot_from_flash command */
+    NDP120_DSP_MB_H2D_EXT_GET_AUDIO_PARAMS  = 0x21,
+    NDP120_DSP_MB_H2D_EXT_GET_INFO          = 0x22,
+    NDP250_DSP_MB_H2D_EXT_CONFIG_DVP        = 0x23,
+    NDP120_DSP_MB_H2D_EXT_SET_ID            = 0x24,
+    NDP120_DSP_MB_H2D_EXT_GET_MEM_INFO      = 0x25,
+    NDP120_DSP_MB_H2D_EXT_CLEAN_DSP_STATE   = 0x26,
+    NDP120_DSP_MB_H2D_EXT_VAD_SENSOR_INIT   = 0x27,
+    NDP120_DSP_MB_H2D_EXT_DNN_METADATA      = 0x28,
+    NDP120_DSP_MB_H2D_EXT_GET_ALGO_CONFIG_SIZES = 0x29,
+    NDP120_DSP_MB_H2D_EXT_SET_BARGE_IN      = 0x2A,
+    NDP120_DSP_MB_H2D_EXT_DSPSYNC_ALIGN_ALL = 0x2B,
+    NDP120_DSP_MB_H2D_EXT_RESET_AND_ENABLE_I2S = 0x2C,
+    NDP120_DSP_MB_H2D_EXT_DNN_ASSIST_PARAMS = 0x2D,
+    NDP120_DSP_MB_H2D_EXT_SENSOR_UPDATE     = 0x2E,
+    NDP120_DSP_MB_H2D_EXT_CUSTOM_REQ        = 0x2F,
+    NDP120_DSP_MB_H2D_EXT_ENABLE_SOFTMAX    = 0x30,
+#ifdef NDP250
+    NDP250_DSP_MB_H2D_EXT_SET_DSP_CV_POSTERIOR = 0x31,
+#endif
+    NDP120_DSP_MB_H2D_EXT_MISC_INPUT_SIZE = 0x32,
+#ifdef NDP250
+    NDP250_DSP_MB_H2D_EXT_MESSAGE_ALGO = 0x33,
+#endif
+    NDP120_DSP_MB_H2D_SET_PWM_TOGGLE     = 0x34,
+    NDP120_DSP_MB_H2D_EXT_GET_GPIO_STATE = 0x35,
+    NDP120_DSP_MB_H2D_EXT_SET_HEARTBEAT  = 0X36,
+    NDP120_DSP_MB_H2D_EXT_NN_MULTI_INPUT_SIZE = 0X37,
+    NDP120_DSP_MB_H2D_EXT_GET_NN_MULTI_INPUT_INFO = 0X38,
+    /* Note : max value for NDP120_DSP_MB_H2D_EXT__END__ is 0x7F */
+    /*        NDP120_MBIN_H2M_EXT MB messages starts from 0x80 */
+    NDP120_DSP_MB_H2D_EXT__END__,
+
+    /* resp */
+    NDP120_DSP_MB_D2H_RESTART               = NDP120_DSP_MB_H2D_RESTART,
+    NDP120_DSP_MB_D2H_ADX_UPPER             = NDP120_DSP_MB_H2D_ADX_UPPER,
+    NDP120_DSP_MB_D2H_ADX_LOWER             = NDP120_DSP_MB_H2D_ADX_LOWER,
+    NDP120_DSP_MB_D2H_MODE_CHANGE           = NDP120_DSP_MB_H2D_MODE_CHANGE,
+    NDP120_DSP_MB_D2H_RESP_NOP              = NDP120_DSP_MB_H2D_REQUEST_NOP
+};
+
+/**
+ * @brief DSP to HOST request
+ */
+enum {
+    /* req */
+    /* IMPORTANT
+       Values below that require a reply must be in the range of 0xA - 0x0F
+       and cannot overlap with tne NDP_DSP_MB_H2D values above */
+
+    NDP120_DSP_MB_D2H_WATERMARK             = 0x0F,
+    NDP120_DSP_MB_D2H_EXTRACT_READY         = 0x10,
+    NDP120_DSP_MB_D2H_RUNNING               = 0x12,
+    NDP120_DSP_MB_D2H_DEBUG                 = 0x13,
+    NDP120_DSP_MB_D2H_ALGO_ERROR_INIT       = 0x14,
+    NDP120_DSP_MB_D2H_ALGO_ERROR_PROCESS    = 0x15,
+    NDP120_DSP_MB_D2H_NO_DNN_MEM            = 0x16  /* not used anymore */ ,
+    NDP120_DSP_MB_D2H_NO_DSP_MEM            = 0x17  /* not used anymore */ ,
+    NDP120_DSP_MB_D2H_NO_VAD_MIC            = 0x18,
+    NDP120_DSP_MB_D2H_UNKNOWN_MIC_STATE     = 0x19,
+
+    NDP120_DSP_MB_D2H_CUSTOM_MSG            = 0x20,
+    NDP120_DSP_MB_D2H_INSUF_OPEN_RAM_MEM    = 0x21,
+    NDP120_DSP_MB_D2H_EXTRACT_DELAY_ERROR   = 0x22,
+    NDP120_DSP_MB_D2H_ERROR_INVALID_LENGTH  = 0x23,
+    NDP120_DSP_MB_D2H_ERROR_INVALID_ADDR    = 0x24,
+    NDP120_DSP_MB_D2H_METADATA_UNAVAILABLE  = 0x25,
+    NDP120_DSP_MB_D2H_FLOW_LOOP_FOUND       = 0x26,
+    NDP120_DSP_MB_D2H_ERROR_INVALID_GPIO    = 0x27,
+    NDP120_DSP_MB_D2H_ERROR_SERIAL_TIMEOUT  = 0x28,
+    NDP120_DSP_MB_D2H_ERROR_SERIAL_ERROR    = 0x29,
+    NDP120_DSP_MB_D2H_SENSOR_UPDATE_ERROR   = 0x2A,
+    NDP120_DSP_MB_D2H_SENSOR_INVALID_ARGS   = 0x2B,
+    NDP120_DSP_MB_D2H_INVALID_ACT_TYPE      = 0x2C,
+    NDP120_DSP_MB_D2H_INVALID_NUM_ENTRIES   = 0x2D,
+
+    /* resp */
+    NDP120_DSP_MB_H2D_WATERMARK             = NDP120_DSP_MB_D2H_WATERMARK,
+    NDP120_DSP_MB_H2D_EXTRACT_READY         = NDP120_DSP_MB_D2H_EXTRACT_READY,
+    NDP120_DSP_MB_H2D_RUNNING               = NDP120_DSP_MB_D2H_RUNNING,
+    NDP120_DSP_MB_H2D_DEBUG                 = NDP120_DSP_MB_D2H_DEBUG,
+    NDP120_DSP_MB_H2D_ALGO_ERROR_INIT       = NDP120_DSP_MB_D2H_ALGO_ERROR_INIT,
+    NDP120_DSP_MB_H2D_UNKNOWN_MIC_STATE     = NDP120_DSP_MB_D2H_UNKNOWN_MIC_STATE
+};
+
+/**
+ * @brief Message type
+ */
+enum {
+    MB_REQ  = 0,
+    MB_RESP = 1
+};
+
+enum {
+    NDP120_D2M_INVALID_REQ = 0xBAD4,
+    NDP120_D2H_INVALID_REQ = 0xDEAD
+};
+
+enum {
+    NDP120_H2D_CUSTOM_MSG_MAX_LENGTH = 112
+};
+
+enum ndp120_ops_e {
+    NDP120_DSP_FW_GET_OP = 1,
+    NDP120_DSP_FW_SET_OP
+};
+
+/* Barge-in NDP as I2S SLAVE */
+enum {
+    BARGE_IN_STATUS = 0,
+    BARGE_IN_INIT = 1
+};
+
+/**
+ * @brief Parameters required for the mailbox communication between the
+ *      host and DSP, supporting configurations with multiple nn input
+ *      parameters.
+ */
+typedef struct {
+    uint8_t set;
+    uint8_t nn_id;
+    uint8_t num_inputs;
+    uint8_t pad;
+    uint16_t input_size[NDP_DNN_MAX_NUM_INPUTS];
+} nn_multi_input_size_mb_info_t;
+
+#endif

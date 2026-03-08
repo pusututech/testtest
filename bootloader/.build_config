@@ -1,0 +1,5 @@
+# Build config
+BOARD=ats3089c_dev_watch
+APPLICATION=recovery
+SUB_APP=
+APP_CONF=

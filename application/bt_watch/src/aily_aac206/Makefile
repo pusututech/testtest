@@ -1,0 +1,12 @@
+obj-y += aily_aac206.o
+obj-y += src/syntiant_ndp.o
+obj-y += src/syntiant_portability.o
+obj-y += src/checksum.o
+obj-y += src/syntiant_package.o
+obj-y += src/syntiant_ndp_error.o
+obj-y += src/syntiant_ndp120.o
+obj-y += src/syntiant_ndp120_mailbox.o
+obj-y += src/syntiant_ndp120_ph.o
+obj-y += src/syntiant_ndp_common_config.o
+obj-y += src/syntiant_ndp120_config_misc.o
+obj-y += src/syntiant_ndp120_config.o
